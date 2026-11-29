@@ -76,5 +76,17 @@ Rotary Evaporator was invented in 1950
 
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+
+- Idea
+   * Detail
+   *
+   *
+-  
+   *
+   * 
+   *
+-  
+   *
+   *
+   * 
+
