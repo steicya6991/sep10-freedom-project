@@ -77,16 +77,18 @@ Rotary Evaporator was invented in 1950
 
 ## Part B: possible future technology
 
-- Idea
-   * Detail
-   *
-   *
--  
-   *
-   * 
-   *
--  
-   *
-   *
-   * 
+- A laser cutter with a brain-reading piece 
+   * It would know what a human would need to cut
+   * Without going on the computer and waiting to cut
+   * It would be easy to get the parts done and the project done quickly
+
+- A Legos block changes to any shape to then back into a legos
+   * It's flexible
+   * There would be zero-waste because it would change back into its form
+   * The Lego can have a curve and stretch but also its a rough material
+
+-  A drill that can cut, measure and dig holes
+   * All in one and not need to buy any other tools
+   * Build in laser 
+   * A blade that can cut probably any type of materials
 
