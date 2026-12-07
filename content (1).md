@@ -19,11 +19,10 @@ I searched for apps for the Industrial Designer and some were blocked then kept 
 * Newest App: [Fusion](https://www.autodesk.com/products/fusion-360/overview ),[Freecad.org](https://www.freecad.org/)
 
 The Autodesk.com came out on September 24, 2013
- * There are examples of what to link to.
- - Autodesk Fusion is your all-in-one solution for rapid prototyping
- - design for manufacturing, offering tools
- - It has videos to be able to explore how to design.
-
+  * There are examples of what to link to.
+  - Autodesk Fusion is your all-in-one solution for rapid prototyping
+  - design for manufacturing, offering tools
+  - It has videos to be able to explore how to design.
  Freecad.org came out  October 29, 2002.
 * Shape can be based on properties such as numeric values, texts, on/off buttons, or even other objects.
    -  3D modeler to design real-life objects of any size
