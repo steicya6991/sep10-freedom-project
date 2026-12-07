@@ -23,8 +23,9 @@ The Autodesk.com came out on September 24, 2013
   - Autodesk Fusion is your all-in-one solution for rapid prototyping
   - design for manufacturing, offering tools
   - It has videos to be able to explore how to design.
+
  Freecad.org came out  October 29, 2002.
-* Shape can be based on properties such as numeric values, texts, on/off buttons, or even other objects.
+  * Shape can be based on properties such as numeric values, texts, on/off buttons, or even other objects.
    -  3D modeler to design real-life objects of any size
    -  To sketch geometry constrained 2D shapes
    -  To be able to adjust the design details
