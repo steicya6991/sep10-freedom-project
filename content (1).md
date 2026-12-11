@@ -1,3 +1,4 @@
+<img width="170" height="167" alt="Screenshot 2026-11-08 3 26 06 PM" src="https://github.com/user-attachments/assets/c395914a-b342-44d0-bc56-1829fc0a5708" />
 # Content
 Topic: **Industrial Design**
 
