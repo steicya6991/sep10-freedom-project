@@ -1,4 +1,4 @@
-<img width="170" height="167" alt="Screenshot 2026-11-08 3 26 06 PM" src="https://github.com/user-attachments/assets/c395914a-b342-44d0-bc56-1829fc0a5708" />
+
 # Content
 Topic: **Industrial Design**
 
@@ -49,7 +49,7 @@ The Autodesk.com came out on September 24, 2013
  * The laser cutting comes with two different types of software.
    - Design software is the tool design in wanting what the laser should cut.
    - Control software that handles the machine and the commands it needs to do to get the job done.
-
+<img width="170" height="167" alt="Screenshot 2026-11-08 3 26 06 PM" src="https://github.com/user-attachments/assets/c395914a-b342-44d0-bc56-1829fc0a5708" />
 ## The oldest:
 * The machines between the 90s: CNC Milling Machine,Rotary Evaporator
 
