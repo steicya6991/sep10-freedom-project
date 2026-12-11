@@ -1,13 +1,8 @@
 # Content
-Topic: **Industrial Designer**
+Topic: **Industrial Design**
 
 ## Overview/Intro/Context
-Industrial Designers use AI tools to make thousands of product shapes in minutes.
-- This helps to reduce the waste in making 3D models come to life.
-- 3D Modeling and CAD (computer aided design)
-- Prototyping Hardware, Engineering, and AI Tools 
-* Designs the form, function, and user experience of physical products — from consumer electronics to furniture to medical tools.
-* Study target users, market trends, and product needs before sketching.
+I am finding 
 
 ## Part A: existing technology
 I searched for apps for the Industrial Designer and some were blocked then kept looking for apps that were designing 3D. I couldn't find much so I used YouTube to find and at first there was nothing to then show up apps that Industrial designers would use (not sure if it counts). Some didn't fit so I kept looking.
@@ -33,12 +28,12 @@ The Autodesk.com came out on September 24, 2013
 ## The middle:
 * Both are between the middle towards the end of the 90s: [Rhino](https://www.rhino3d.com/),Laser cutter machine
 
-- The app of Rhino3d.com was released in April 1994
-Here are some of what the app has: 
+ - The app of Rhino3d.com was released in April 1994
+   Here are some of what the app has: 
  * There are special features:
-   - Fast, accessible, accuracy, compatibility, cross- platform, etc.
+ - Fast, accessible, accuracy, compatibility, cross- platform, etc.
  * Has model creation tools, editing tools
-   - Points, curves, solids, etc.
+ - Points, curves, solids, etc.
 
 - The laser cutter machine Was introduced in 1965
  * The laser cutter is a machine capable of cutting and engraving with great precision on different types of materials:
