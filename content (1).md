@@ -2,7 +2,9 @@
 Topic: **Industrial Design**
 
 ## Overview/Intro/Context
-I am finding 
+I am finding technology that involves online and hardware which also show how the technology is used and what each one does.<img width="508" height="320" alt="Screenshot 2026-11-08 2 16 22 PM" src="https://github.com/user-attachments/assets/3f9790be-bdb4-4d95-a8d7-58d8f01b229d" />
+<img width="508" height="320" alt="Screenshot 2026-11-08 2 16 22 PM" src="https://github.com/user-attachments/assets/0144e67b-625f-4cb0-98ea-06484861d70b" />
+
 
 ## Part A: existing technology
 I searched for apps for the Industrial Designer and some were blocked then kept looking for apps that were designing 3D. I couldn't find much so I used YouTube to find and at first there was nothing to then show up apps that Industrial designers would use (not sure if it counts). Some didn't fit so I kept looking.
