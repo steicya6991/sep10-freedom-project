@@ -3,9 +3,7 @@
 Topic: **Industrial Design**
 
 ## Overview/Intro/Context
-I am finding technology that involves online and hardware which also show how the technology is used and what each one does.<img 
-
-
+I am finding technology that involves online and hardware which also show how the technology is used and what each one does. The goal is finding technology that anyone don't know much and create a technology that haven't been created yet.
 ## Part A: existing technology
 I searched for apps for the Industrial Designer and some were blocked then kept looking for apps that were designing 3D. I couldn't find much so I used YouTube to find and at first there was nothing to then show up apps that Industrial designers would use (not sure if it counts). Some didn't fit so I kept looking.
 
