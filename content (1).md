@@ -2,8 +2,7 @@
 Topic: **Industrial Design**
 
 ## Overview/Intro/Context
-I am finding technology that involves online and hardware which also show how the technology is used and what each one does.<img width="508" height="320" alt="Screenshot 2026-11-08 2 16 22 PM" src="https://github.com/user-attachments/assets/3f9790be-bdb4-4d95-a8d7-58d8f01b229d" />
-<img width="508" height="320" alt="Screenshot 2026-11-08 2 16 22 PM" src="https://github.com/user-attachments/assets/0144e67b-625f-4cb0-98ea-06484861d70b" />
+I am finding technology that involves online and hardware which also show how the technology is used and what each one does.<img 
 
 
 ## Part A: existing technology
@@ -20,6 +19,7 @@ The Autodesk.com came out on September 24, 2013
   - Autodesk Fusion is your all-in-one solution for rapid prototyping
   - design for manufacturing, offering tools
   - It has videos to be able to explore how to design.
+<img width="508" height="320" alt="Screenshot 2026-11-08 2 16 22 PM" src="https://github.com/user-attachments/assets/0144e67b-625f-4cb0-98ea-06484861d70b" />
 
  Freecad.org came out  October 29, 2002.
   * Shape can be based on properties such as numeric values, texts, on/off buttons, or even other objects.
