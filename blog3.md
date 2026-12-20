@@ -4,5 +4,12 @@
 # Entry 3: 
 ##### 12/15/26
 
-# Context:
+# Context: 
+
+
+# Engineering Design Process 
+
+
+
+# Skills
 
