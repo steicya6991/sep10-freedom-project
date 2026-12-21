@@ -10,7 +10,7 @@ Which became a great help when creating these tools.
 
 # Engineering Design Process 
 The first thing I had to think of was these questions:
-- What tool can make it easy to design?
+- What tool can make the design part easier?
 - What can help to quickly create a design?
 - How could the Industrial Designer use them?
 
