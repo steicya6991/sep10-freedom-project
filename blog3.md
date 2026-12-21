@@ -6,6 +6,7 @@
 
 # Context: 
 The last few Mondays, in class we were talking about future technology that one day could possibly be created. So with my project which is Industrial Design I had to figure what an Industrial Designer would use or what could make the design progress easier for them. I put myself in their shoes to think of ideas that can be helpful. 
+Which became a great help when creating these tools.
 
 # Engineering Design Process 
 The first thing I had to think of was these questions:
@@ -25,8 +26,8 @@ These questions helped me to figure out the tools that I have thought of. The fi
 - A drill that can cut,measure,and create holes
     * This could be a big help when building a big design, so there wouldn't be buying pieces of parts of tools
     * It would be all in one making easier
-    * 
-
-
+    * There would be more time into adding details on a project
+After thinking of these tools, I thought to myself how great these tools sound in being easy and incredible for many workers to use their times better than staying for hours in making one part of their project.
 # Skills
-
+ - This part of the project helped me to use my creative ideas to think outside of the box and do research in seeing what ideas are already created in the real world. Which helped me think of ideas that some of the tools are just around someone's house but many people don't think that one tiny object like a Lego can make a big difference in designing.
+ - Also, another skill would be having a better understanding in certain things because some designer are needed tools that can be easy and quick. They don't want a tool that can make a job harder than has to be rather than being quick to get other the job, having to go home early than staying back. I know many people hate staying late for adding the last touches on a project which involves someone like me.
