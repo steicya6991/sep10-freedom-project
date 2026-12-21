@@ -1,14 +1,31 @@
 ## SEP 10 Freedom Project
 ---
 
-# Entry 3: 
+# Entry 3: FP Content
 ##### 12/15/26
 
 # Context: 
-
+The last few Mondays, in class we were talking about future technology that one day could possibly be created. So with my project which is Industrial Design I had to figure what an Industrial Designer would use or what could make the design progress easier for them. I put myself in their shoes to think of ideas that can be helpful. 
 
 # Engineering Design Process 
+The first thing I had to think of was these questions:
+- What tool can make it easy to design?
+- What can help to quickly create a design?
+- How could the Industrial Designer use them?
 
+These questions helped me to figure out the tools that I have thought of. The first few were already known or as well some of the tools were just counting buildings based on the tool. So I had to create some tools that can help with designing, quick process and making the design easier to build. I thought of these:
+
+- A laser cutter with a brain-reading piece
+     * It would be a quick process instead of waiting near the computer and trying to type in parts is needed to cut
+     * It's easier because if someone would forget how to do this certain part, there would be a brain reader that is able to think of what part is needed to cut.
+- A Lego Block changes to any shape to then back into a lego
+    * It could be seen as clay but over time the clay could dry up, the Lego won't dry up
+    * It would be flexible as well
+    * Also there wouldn't be any waste
+- A drill that can cut,measure,and create holes
+    * This could be a big help when building a big design, so there wouldn't be buying pieces of parts of tools
+    * It would be all in one making easier
+    * 
 
 
 # Skills
