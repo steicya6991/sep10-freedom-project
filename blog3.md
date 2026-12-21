@@ -14,7 +14,7 @@ The first thing I had to think of was these questions:
 - What can help to quickly create a design?
 - How could the Industrial Designer use them?
 
-These questions helped me to figure out the tools that I have thought of. The first few were already known or as well some of the tools were just counting buildings based on the tool. So I had to create some tools that can help with designing, quick process and making the design easier to build. I thought of these:
+These questions helped me to figure out the tools that I have thought of. The first few were already known or as well some of the tools were just continuing on the other tools that had already being created. So I had to create some tools that can help with designing, quick process and making the design easier to build. I thought of these:
 
 - A laser cutter with a brain-reading piece
      * It would be a quick process instead of waiting near the computer and trying to type in parts is needed to cut
